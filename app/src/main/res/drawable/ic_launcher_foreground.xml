@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Document / Grade Sheet body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,20 L32,88 L76,88 L76,36 L60,20 Z" />
+
+    <!-- Folded corner of document -->
+    <path
+        android:fillColor="#BBDEFB"
+        android:pathData="M60,20 L60,36 L76,36 Z" />
+
+    <!-- Line 1 - Grade row -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M38,42 L58,42 L58,45 L38,45 Z" />
+
+    <!-- Line 2 - Grade row -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M38,50 L65,50 L65,53 L38,53 Z" />
+
+    <!-- Line 3 - Grade row -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M38,58 L62,58 L62,61 L38,61 Z" />
+
+    <!-- Star badge - bottom right -->
+    <!-- Star shape (5-pointed) -->
+    <path
+        android:fillColor="#FDD835"
+        android:strokeColor="#F9A825"
+        android:strokeWidth="1"
+        android:pathData="
+            M76,72
+            L79.5,82
+            L90,82
+            L82,88.5
+            L85,98.5
+            L76,92.5
+            L67,98.5
+            L70,88.5
+            L62,82
+            L72.5,82
+            Z" />
+
+    <!-- Letter A inside star -->
+    <path
+        android:fillColor="#1565C0"
+        android:pathData="M76,79 L73,87 L79,87 Z
+                          M74,85 L78,85 L78,87 L74,87 Z" />
+
+</vector>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "291283346900",
+    "project_id": "finalexer2badianajohnlyo-b12aa",
+    "storage_bucket": "finalexer2badianajohnlyo-b12aa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:291283346900:android:477275ba230d966ab1a241",
+        "android_client_info": {
+          "package_name": "com.example.finalexer2badianajohnlyod"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzVpWQgXny7S_3AfD-Fe9zfGHiZbD2awc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tv_item_semester"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="1st Semester"
+                android:textStyle="bold"
+                android:textColor="#1565C0"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/tv_item_final_grade"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1.25"
+                android:textStyle="bold"
+                android:textColor="#0D47A1"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tv_item_grades"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Midterm: 95.0 | Finals: 92.0"
+            android:textSize="13sp"
+            android:textColor="#757575"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:id="@+id/tv_item_descriptive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Excellent"
+            android:textSize="13sp"
+            android:textColor="#424242"
+            android:layout_marginTop="2dp" />
+
+        <TextView
+            android:id="@+id/tv_item_timestamp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2024-03-20 14:00:00"
+            android:textSize="11sp"
+            android:textColor="#9E9E9E"
+            android:layout_gravity="end"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

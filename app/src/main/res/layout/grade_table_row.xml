@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Inline grade table rows — paste directly inside activity_main.xml
+     OR use as a standalone include file -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- Row: 97-100 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#FFFFFF" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="97–100" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="1.00" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Highly Excellent" android:textSize="12sp" android:textColor="#212121"/>
+    </LinearLayout>
+    <!-- Row: 94-96 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#F5F5F5" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="94–96" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="1.25" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Excellent" android:textSize="12sp" android:textColor="#212121"/>
+    </LinearLayout>
+    <!-- Row: 91-93 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#FFFFFF" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="91–93" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="1.50" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Very Superior" android:textSize="12sp" android:textColor="#212121"/>
+    </LinearLayout>
+    <!-- Row: 88-90 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#F5F5F5" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="88–90" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="1.75" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Superior" android:textSize="12sp" android:textColor="#212121"/>
+    </LinearLayout>
+    <!-- Row: 85-87 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#FFFFFF" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="85–87" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="2.00" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Very Good" android:textSize="12sp" android:textColor="#212121"/>
+    </LinearLayout>
+    <!-- Row: 82-84 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#F5F5F5" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="82–84" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="2.25" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Good" android:textSize="12sp" android:textColor="#212121"/>
+    </LinearLayout>
+    <!-- Row: 79-81 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#FFFFFF" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="79–81" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="2.50" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Satisfactory" android:textSize="12sp" android:textColor="#212121"/>
+    </LinearLayout>
+    <!-- Row: 76-78 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#F5F5F5" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="76–78" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="2.75" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Fair" android:textSize="12sp" android:textColor="#212121"/>
+    </LinearLayout>
+    <!-- Row: 75 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#FFFFFF" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="75" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="3.00" android:textSize="12sp" android:textColor="#212121"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Passed" android:textSize="12sp" android:textColor="#212121"/>
+    </LinearLayout>
+    <!-- Row: Below 75 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="#FFEBEE" android:padding="8dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Below 75" android:textSize="12sp" android:textColor="#C62828"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="5.00" android:textSize="12sp" android:textColor="#C62828"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="2" android:text="Failed" android:textSize="12sp" android:textColor="#C62828"/>
+    </LinearLayout>
+
+</LinearLayout>
